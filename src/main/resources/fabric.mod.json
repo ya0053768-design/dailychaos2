@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "dailychaos",
+	"version": "${version}",
+	"name": "Daily Chaos",
+	"description": "Каждый игровой день (кроме первого) начинается со случайного ивента. На подготовку даётся 1:30.",
+	"authors": [],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"ru.dailychaos.DailyChaosMod"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
