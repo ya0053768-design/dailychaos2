@@ -23,7 +23,7 @@ public final class EventHooks {
 			if (!EventManager.isActive("hydra")) {
 				return;
 			}
-			if (!(entity instanceof Enemy) || entity.getCommandTags().contains("chaos_clone")) {
+			if (!(entity instanceof Enemy) || entity.entityTags().contains("chaos_clone")) {
 				return;
 			}
 			if (!(entity.level() instanceof ServerLevel level)) {
